@@ -108,7 +108,11 @@ Conceito: **uma garagem japonesa à noite**. Fundo escuro para que o carro seja 
 - **Os dados dos carros são fixos no HTML** e fictícios.
 - **Taxa de juros ilustrativa:** 1,5% ao mês foi escolhida para demonstração e não representa uma simulação de financiamento real.
 
+---
 
+## Execução do projeto
+
+Para acessar o projeto utilize o link https://ndu-xl.github.io/projeto-integrador-frontend-eduardo-franca/ no navegador ou aperte em cima
 ---
 
 ## Avaliação em Pares
