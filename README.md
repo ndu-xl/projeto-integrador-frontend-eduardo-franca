@@ -1,6 +1,3 @@
-melhoria no README.md
-acrescentar uma seção explicando como executar o sistema e quais tecnologias foram utilizadas
-
 # SellCar
 
 Loja online de **clássicos e raros carros JDM** (*Japanese Domestic Market*) dos anos 80 e 90. O projeto é o front-end de um catálogo de carros com vídeo, cadastro de cliente, simulador de parcelas e solicitação de contato com o vendedor.
@@ -116,10 +113,10 @@ Conceito: **uma garagem japonesa à noite**. Fundo escuro para que o carro seja 
 ## Execução do projeto
 
 Para acessar o projeto utilize o link https://ndu-xl.github.io/projeto-integrador-frontend-eduardo-franca/ no navegador ou aperte em cima
+
 ---
 
 ## Avaliação em Pares
 
-Esta seção será preenchida conforme as orientações da disciplina, incluindo as avaliações realizadas pelos integrantes do grupo.
-
-**Avaliações pendentes:** aguardando realização e preenchimento.
+melhoria no README.md
+acrescentar uma seção explicando como executar o sistema e quais tecnologias foram utilizadas
