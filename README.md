@@ -1,3 +1,6 @@
+melhoria no README.md
+acrescentar uma seção explicando como executar o sistema e quais tecnologias foram utilizadas
+
 # SellCar
 
 Loja online de **clássicos e raros carros JDM** (*Japanese Domestic Market*) dos anos 80 e 90. O projeto é o front-end de um catálogo de carros com vídeo, cadastro de cliente, simulador de parcelas e solicitação de contato com o vendedor.
